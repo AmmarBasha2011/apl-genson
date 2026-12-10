@@ -1,0 +1,20 @@
+{
+  "name": "genson",
+  "package": "genson",
+  "version": "1.0.0",
+  "title": "مكتبة genson للغة APL",
+  "description": "مكتبة genson للغة APL. كلمات عربية للغة APL تلف حزمة genson.",
+  "entry": "genson_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "genson"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "genson"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-genson"
+}
